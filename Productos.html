@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Productos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <h1 class="logo">AdminPanel</h1>
+        <div class="user-info">
+            <span class="user-name">Juan Perez</span>
+            <div class="user-avatar">JP</div>
+        </div>
+    </div>
+</header>
+
+<div class="main-container">
+    <aside class="sidebar">
+        <nav class="sidebar-nav">
+            <ul class="nav-list">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">
+                        <span class="nav-icon">📊</span>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Productos.html" class="nav-link active">
+                        <span class="nav-icon">🛒</span>
+                        <span class="nav-text">Productos</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Usuario.html" class="nav-link active">
+                        <span class="nav-icon">🧍</span>
+                        <span class="nav-text">Usuarios</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Ventas.html" class="nav-link active">
+                        <span class="nav-icon">💰</span>
+                        <span class="nav-text">Ventas</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Configuracion.html" class="nav-link active">
+                        <span class="nav-icon">⚙️</span>
+                        <span class="nav-text">Configuración</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h2 class="page-title">Productos</h2>
+            <p class="page-description">Gestión de inventario</p>
+        </div>
+
+        <button class="btn-add">+ Agregar Producto</button>
+
+        <div class="cards-container">
+            
+            <article class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="Imagenes/Camisa.webp" alt="Camisa Oxford">
+                    <span class="brand-tag">Levi's</span>
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Camisa Oxford</h3>
+                    <p class="product-info">Talla: <strong>M</strong> | Stock: <strong>50</strong></p>
+                    <p class="product-price">$20.00</p>
+                    <div class="card-actions">
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="Imagenes/Zapatos.webp" alt="Zapatos Derby">
+                    <span class="brand-tag">Clarks</span>
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Zapatos Derby</h3>
+                    <p class="product-info">Talla: <strong>42</strong> | Stock: <strong>30</strong></p>
+                    <p class="product-price">$45.00</p>
+                    <div class="card-actions">
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="card-image-wrapper">
+                    <img src="Imagenes/descarga.webp" alt="Gorra Deportiva">
+                    <span class="brand-tag">Nike</span>
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Gorra Deportiva</h3>
+                    <p class="product-info">Talla: <strong>Única</strong> | Stock: <strong>100</strong></p>
+                    <p class="product-price">$15.00</p>
+                    <div class="card-actions">
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

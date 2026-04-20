@@ -76,8 +76,8 @@ body {
     display: flex;
   justify-content: space-between;
   align-items: center;
-  max-width: 100%; /* Cambiado para que ocupe todo el ancho como en la imagen */
-  padding: 0 20px; /* Cambiado: quitamos el error del padding */
+  max-width: 100%; /* Cambiado para que ocupe todo el ancho de la pagina */
+  padding: 0 20px; 
 
 }
 
@@ -188,4 +188,101 @@ body {
     display: flex; /* Alinea icono e info de lado a lado */
     align-items: center;
     gap: 15px;
+}
+
+/*========= Productos========*/
+
+/* =========================================
+   SECCIÓN ESPECÍFICA DE PRODUCTOSz
+========================================= */
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap; /* Para que las cards bajen si no hay espacio */
+    gap: 20px;
+    justify-content: center;
+    padding: auto;
+    
+}
+
+/* 2. Estilo base de la Card */
+.product-card {
+    background: var(--bg-primary);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    flex:1 1 280px;; /* 3 columnas */
+    max-width: 320px; /* Tamaño mínimo para que no se vean mal en móvil */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Efecto de elevación */
+}
+
+/* 3. Ajuste de la Imagen (Miniatura de la card) */
+.product-img-card {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 4. Cuerpo de la Card (Padding y Flex) */
+.card-body {
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+/* 5. Estilo para la Marca (Reutilizando tu .brand-tag) */
+.brand-tag {
+    background-color: #E2E8F0;
+    color: var(--primary-color);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    align-self: flex-start; /* Evita que ocupe todo el ancho */
+    margin-bottom: 10px;
+}
+
+/* 6. Precio y Detalles */
+.product-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin: 10px 0;
+}
+
+/* 7. Botones de Acción (Ahora en fila al final) */
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto; /* Empuja los botones siempre al final de la card */
+}
+
+/* Reutilizamos tus botones actuales con un ajuste de ancho */
+.btn-edit, .btn-delete {
+    flex: 1; /* Ambos botones ocupan el mismo espacio */
+    text-align: center;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    border: none;
+    transition: var(--transition-fast);
+}
+
+.btn-edit 
+{ 
+    background-color: var(--secondary-color); color: white; 
+}
+.btn-delete 
+{ 
+    background-color: var(--accent-color); color: white; 
 }
