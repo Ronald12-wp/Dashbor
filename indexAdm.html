@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo-Adm.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar-menu">
+            <div class="sidebar-header">
+                <h2>AdminPanel</h2>
+            </div>
+            <nav class="menu-items">
+                <a href="#" class="active"><i class="fas fa-chart-pie"></i> Dashboard</a>
+                <a href="#"><i class="fas fa-user"></i> Usuarios</a>
+                <a href="#"><i class="fas fa-shopping-cart"></i> Ventas</a>
+                <a href="#"><i class="fas fa-box"></i> Pedidos</a>
+                <a href="#"><i class="fas fa-tag"></i> Productos</a> 
+                <a href="#"><i class="fas fa-cog"></i> Configuración</a>
+            </nav>
+        </aside>
+
+        <main class="main-layout">
+            <header class="dashboard-header">
+                <h1>Bienvenido</h1>
+                <div class="user-profile">
+                    <span>Administrador</span>
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+                <section class="stats-grid">
+                    <div class="stat-card usuarios">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <p>Usuarios</p>
+                            <span>1,234</span>
+                        </div>
+                    </div>
+                    <div class="stat-card ventas">
+                        <i class="fas fa-dollar-sign"></i>
+                        <div>
+                            <p>Ventas</p>
+                            <span>$45,678</span>
+                        </div>
+                    </div>
+                    <div class="stat-card pedidos">
+                        <i class="fas fa-truck"></i>
+                        <div>
+                            <p>Pedidos</p>
+                            <span>89</span>
+                        </div>
+                    </div>
+                    <div class="stat-card ingresos">
+                        <i class="fas fa-wallet"></i>
+                        <div>
+                            <p>Ingresos</p>
+                            <span>$12,345</span>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="main-grid">
+                    <section class="chart-section">
+                        <h3>Rendimiento Semanal</h3>
+                        <div class="css-chart">
+                            <div class="bar" style="height: 40%;" data-label="L"></div>
+                            <div class="bar" style="height: 70%;" data-label="M"></div>
+                            <div class="bar" style="height: 55%;" data-label="M"></div>
+                            <div class="bar" style="height: 90%;" data-label="J"></div>
+                            <div class="bar" style="height: 65%;" data-label="V"></div>
+                            <div class="bar" style="height: 80%;" data-label="S"></div>
+                            <div class="bar" style="height: 95%;" data-label="D"></div>
+                        </div>
+                    </section>
+
+                    <section class="table-section">
+                        <h3>Pedidos Recientes</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Producto</th>
+                                    <th>Estado</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Laptop Pro</td><td><span class="badge ok">Listo</span></td><td>$1,200</td></tr>
+                                <tr><td>Monitor 4K</td><td><span class="badge wait">Pendiente</span></td><td>$450</td></tr>
+                                <tr><td>Teclado RGB</td><td><span class="badge ok">Listo</span></td><td>$120</td></tr>
+                            </tbody>
+                        </table>
+                    </section>
+
+                    <aside class="widgets-side">
+                        <div class="widget-card">
+                            <h4>Meta Mensual</h4>
+                            <div class="progress-bar"><div class="fill" style="width: 75%;"></div></div>
+                            <small>75% completado</small>
+                        </div>
+                        <div class="widget-card">
+                            <h4>Notificaciones</h4>
+                            <ul class="notif-list">
+                                <li><i class="fas fa-circle"></i> Nueva venta</li>
+                                <li><i class="fas fa-circle"></i> Stock bajo</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
